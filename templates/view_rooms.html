@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head><title>Rooms List</title></head>
+<body>
+<h2>Rooms List</h2>
+<table border="1">
+    <tr>
+        <th>ID</th><th>Room Number</th><th>Type</th><th>Price per day</th><th>Status</th>
+    </tr>
+    {% for room in rooms %}
+    <tr>
+        <td>{{ room[0] }}</td>
+        <td>{{ room[1] }}</td>
+        <td>{{ room[2] }}</td>
+        <td>{{ room[3] }}</td>
+        <td>{{ room[4] }}</td>
+    </tr>
+    {% endfor %}
+</table>
+<a href="/dashboard">Back to Dashboard</a>
+</body>
+</html>

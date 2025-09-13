@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Room</title>
+</head>
+<body>
+    <h2>Update Room</h2>
+    <form method="post">
+        <label>Room Number:</label>
+        <input type="text" name="number" value="{{ room[1] }}" required><br><br>
+        <label>Room Type:</label>
+        <input type="text" name="type" value="{{ room[2] }}" required><br><br>
+        <label>Price:</label>
+        <input type="number" name="price" value="{{ room[3] }}" required><br><br>
+        <button type="submit">Update Room</button>
+    </form>
+    <br>
+    <a href="{{ url_for('rooms.view_rooms') }}">Back to Rooms</a>
+</body>
+</html>
